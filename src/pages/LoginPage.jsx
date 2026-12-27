@@ -13,6 +13,7 @@ export default function LoginPage() {
   const [form, setForm] = useState(initialForm);
   const [errors, setErrors] = useState({});
   const [touched, setTouched] = useState({});
+  const [authError, setAuthError] = useState("");
   const { login } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
@@ -23,6 +24,7 @@ export default function LoginPage() {
 
     setForm((currentForm) => ({ ...currentForm, [name]: newValue }));
     setErrors((currentErrors) => ({ ...currentErrors, [name]: "" }));
+    setAuthError("");
     setTouched((currentTouched) => ({ ...currentTouched, [name]: true }));
   }
 
@@ -55,10 +57,14 @@ export default function LoginPage() {
     }
 
     const role = form.accountType === "customer" ? "Покупатель" : "Менеджер";
-    login(
-      { email: form.email, name: form.email.split("@")[0], role },
+    const result = login(
+      { email: form.email, password: form.password, role },
       { remember: form.remember },
     );
+    if (!result.success) {
+      setAuthError(result.error);
+      return;
+    }
 
     const destination = location.state?.from || "/profile";
     navigate(destination, { replace: true });
@@ -134,6 +140,7 @@ export default function LoginPage() {
             <button className="buy large-buy" type="submit" disabled={!isFormValid}>Войти</button>
             <button className="register-reset" type="button" onClick={handleReset}>Сбросить</button>
           </div>
+          {authError && <small className="field-error" role="alert">{authError}</small>}
           <p className="form-hint">Для входа укажите корректный email и пароль длиной не менее 6 символов.</p>
 
           <p className="login-register-link">

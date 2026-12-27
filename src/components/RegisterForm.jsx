@@ -16,7 +16,7 @@ const initialValues = {
 const categoryOptions = ["Техника", "Одежда", "Аксессуары"];
 
 export default function RegisterForm() {
-  const { login } = useAuth();
+  const { register } = useAuth();
   const [values, setValues] = useState(initialValues);
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
@@ -83,7 +83,17 @@ export default function RegisterForm() {
     setErrors(newErrors);
     if (Object.keys(newErrors).length > 0) return;
 
-    login({ name: values.name, email: values.email, role: "Покупатель", categories: values.categories });
+    const result = register({
+      name: values.name,
+      email: values.email,
+      password: values.password,
+      role: "Покупатель",
+      categories: values.categories,
+    });
+    if (!result.success) {
+      setErrors((currentErrors) => ({ ...currentErrors, email: result.error }));
+      return;
+    }
     setSubmitted(true);
   }
 

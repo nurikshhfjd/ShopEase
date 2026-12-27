@@ -139,11 +139,28 @@ describe("Online Store user flows", () => {
 
   it("redirects a guest to login and returns after signing in", async () => {
     const user = userEvent.setup();
+    localStorage.setItem("shop-accounts", JSON.stringify([{
+      email: "buyer@example.com",
+      password: "secret123",
+      name: "Buyer",
+      role: "Покупатель",
+    }]));
     renderStore("/profile");
     await screen.findByRole("heading", { name: "Вход в аккаунт" });
     await user.type(screen.getByLabelText("Email"), "buyer@example.com");
     await user.type(screen.getByLabelText("Пароль"), "secret123");
     await user.click(screen.getByRole("button", { name: "Войти" }));
     expect(await screen.findByRole("heading", { name: "Защищённый профиль" })).toBeInTheDocument();
+  });
+
+  it("does not sign in an email that has not been registered", async () => {
+    const user = userEvent.setup();
+    renderStore("/login");
+    await user.type(screen.getByLabelText("Email"), "unknown@example.com");
+    await user.type(screen.getByLabelText("Пароль"), "secret123");
+    await user.click(screen.getByRole("button", { name: "Войти" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent("не зарегистрирован");
+    expect(localStorage.getItem("shop-user")).toBeNull();
+    expect(sessionStorage.getItem("shop-user")).toBeNull();
   });
 });
