@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Ноутбук Air",
+    "category": "Техника",
+    "price": 429990,
+    "rating": 4.9,
+    "image": "/images/laptop.jpg",
+    "description": "Лёгкий ноутбук для учёбы, работы и творчества. Экран высокой чёткости и автономность на весь день."
+  },
+  {
+    "id": 2,
+    "name": "Наушники",
+    "category": "Техника",
+    "price": 39990,
+    "rating": 4.7,
+    "image": "/images/headphones.jpg",
+    "description": "Беспроводные наушники с чистым звуком и мягкими амбушюрами для ежедневного использования."
+  },
+  {
+    "id": 3,
+    "name": "Футболка",
+    "category": "Одежда",
+    "price": 8990,
+    "rating": 4.5,
+    "image": "/images/tshirt.jpg",
+    "description": "Базовая футболка из мягкого хлопка. Удобная посадка и лаконичный дизайн."
+  },
+  {
+    "id": 4,
+    "name": "Кроссовки Run",
+    "category": "Одежда",
+    "price": 45990,
+    "rating": 4.8,
+    "image": "/images/shoes.jpg",
+    "description": "Лёгкие кроссовки с амортизирующей подошвой для прогулок и активных тренировок."
+  },
+  {
+    "id": 5,
+    "name": "Умные часы",
+    "category": "Техника",
+    "price": 74990,
+    "rating": 4.6,
+    "image": "/images/watch.jpg",
+    "description": "Умные часы для отслеживания активности, уведомлений и ежедневных целей."
+  },
+  {
+    "id": 6,
+    "name": "Рюкзак",
+    "category": "Аксессуары",
+    "price": 18990,
+    "rating": 4.4,
+    "image": "/images/backpack.jpg",
+    "description": "Вместительный городской рюкзак с отделением для ноутбука и надёжными застёжками."
+  },
+  {
+    "id": 7,
+    "name": "Носки",
+    "category": "Одежда",
+    "price": 4990,
+    "rating": 4.4,
+    "image": "/images/03992330800-e1.jpg",
+    "description": "Классические носки для повседневного использования."
+  },
+  {
+    "id": 8,
+    "name": "Галстук",
+    "category": "Аксессуары",
+    "price": 12990,
+    "rating": 4.5,
+    "image": "/images/09569412800-e1.jpg",
+    "description": "Классический галстук для повседневных и деловых образов."
+  },
+  {
+    "id": 9,
+    "name": "Рубашка",
+    "category": "Одежда",
+    "price": 34990,
+    "rating": 4.7,
+    "image": "/images/06322272403-e1.jpg",
+    "description": "Рубашка в полоску для повседневного образа."
+  },
+  {
+    "id": 10,
+    "name": "Кепка",
+    "category": "Аксессуары",
+    "price": 7990,
+    "rating": 4.2,
+    "image": "/images/product-10.jpg",
+    "description": "Кепка для повседневного образа."
+  },
+  {
+    "id": 11,
+    "name": "Ремень",
+    "category": "Аксессуары",
+    "price": 14990,
+    "rating": 4.5,
+    "image": "/images/06399311800-e1.jpg",
+    "description": "Классический ремень с металлической пряжкой."
+  },
+  {
+    "id": 12,
+    "name": "Клавиатура",
+    "category": "Техника",
+    "price": 32990,
+    "rating": 4.7,
+    "image": "/images/9435351455.jpg",
+    "description": "Удобная клавиатура с тихим ходом клавиш."
+  },
+  {
+    "id": 13,
+    "name": "Мини-сумка",
+    "category": "Аксессуары",
+    "price": 21990,
+    "rating": 4.4,
+    "image": "/images/product-13.jpg",
+    "description": "Компактная сумка для необходимых вещей."
+  },
+  {
+    "id": 14,
+    "name": "Бандана",
+    "category": "Аксессуары",
+    "price": 16990,
+    "rating": 4.1,
+    "image": "/images/product-14.jpg",
+    "description": "Бандана для повседневного образа."
+  },
+  {
+    "id": 15,
+    "name": "Фитнес-браслет",
+    "category": "Техника",
+    "price": 19990,
+    "rating": 4.3,
+    "image": "/images/1615b4c5-e0b3-4e78-ac34-e7b25b51a021.avif",
+    "description": "Отслеживайте активность и ежедневные цели."
+  },
+  {
+    "id": 16,
+    "name": "Худи Comfort",
+    "category": "Одежда",
+    "price": 27990,
+    "rating": 4.8,
+    "image": "/images/tshirt.jpg",
+    "description": "Мягкое худи свободного кроя для прохладной погоды."
+  },
+  {
+    "id": 17,
+    "name": "Перчатки",
+    "category": "Аксессуары",
+    "price": 12990,
+    "rating": 4.2,
+    "image": "/images/product-17.jpg",
+    "description": "Перчатки для прохладной погоды."
+  },
+  {
+    "id": 19,
+    "name": "Terrex",
+    "category": "Аксессуары",
+    "price": 38990,
+    "rating": 4.5,
+    "image": "/images/shoes.jpg",
+    "description": "Товар Terrex для повседневного использования."
+  },
+  {
+    "id": 25,
+    "name": "Сумка",
+    "category": "Аксессуары",
+    "price": 24990,
+    "rating": 4.5,
+    "image": "/images/product-25.jpg",
+    "description": "Сумка для повседневного использования."
+  },
+  {
+    "id": 26,
+    "name": "Обувь Adidas",
+    "category": "Одежда",
+    "price": 54990,
+    "rating": 4.8,
+    "image": "/images/product-26.jpg",
+    "description": "Обувь Adidas для повседневных образов."
+  }
+]
